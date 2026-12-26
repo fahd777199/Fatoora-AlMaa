@@ -1,0 +1,10 @@
+فاتورة-الماء-apk/
+├── www/
+│   └── index.html                  ← الكود السابق (مع تقريب السعر المعدل لأقرب 100 للأعلى)
+├── assets/
+│   └── icon-raw.png                ← ارفع هنا صورة الأيقونة المرفقة (1000921861.jpg أو PNG)
+├── package.json
+├── capacitor.config.json
+└── .github/
+    └── workflows/
+        └── build-apk.yml
