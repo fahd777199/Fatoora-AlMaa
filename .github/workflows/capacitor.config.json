@@ -1,8 +1,0 @@
-{
-  "appId": "com.friend.fatooratalmaa",
-  "appName": "فاتورة الماء",
-  "webDir": "www",
-  "server": {
-    "androidScheme": "https"
-  }
-}
